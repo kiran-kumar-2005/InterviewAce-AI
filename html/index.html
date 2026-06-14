@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>InterviewAce AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>🎯 InterviewAce AI</h1>
+
+<select id="questionSelect">
+  <option>What is JavaScript?</option>
+  <option>Explain React.</option>
+  <option>What is Node.js?</option>
+  <option>What is an API?</option>
+  <option>Difference between SQL and NoSQL?</option>
+  <option>Explain REST API.</option>
+  <option>What is Express.js?</option>
+</select>
+
+<textarea
+  id="answer"
+  rows="8"
+  placeholder="Type your answer here..."
+></textarea>
+
+<button onclick="submitAnswer()">
+  Evaluate Answer
+</button>
+
+<button onclick="startVoice()">
+  🎤 Voice Answer
+</button>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
